@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+outputs/*.joblib
+outputs/*.csv
+outputs/*.json
+chroma_db/
+.env
+.env.*
+.vscode/
+.ipynb_checkpoints/
+*.log
+outputs/
+vector_db/

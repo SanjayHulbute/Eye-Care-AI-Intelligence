@@ -1,0 +1,24 @@
+MEDICAL DEVICE MAINTENANCE
+
+Medical devices require regular maintenance to support
+reliable operation and performance.
+
+Preventive maintenance:
+Scheduled inspection and servicing intended to reduce the
+likelihood of unexpected equipment problems.
+
+Corrective maintenance:
+Maintenance performed after a fault or equipment problem
+has occurred.
+
+Device telemetry:
+Operational measurements such as temperature, operating
+hours, error events, and equipment status.
+
+Predictive maintenance:
+An analytical approach that uses historical equipment data
+to estimate the likelihood of future maintenance needs.
+
+This project uses synthetic device telemetry data for
+educational predictive-maintenance experiments. It does not
+represent actual manufacturer or hospital equipment records.

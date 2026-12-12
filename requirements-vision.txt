@@ -1,0 +1,4 @@
+# Install separately after core modules work.
+torch
+torchvision
+pillow

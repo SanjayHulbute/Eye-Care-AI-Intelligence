@@ -1,0 +1,23 @@
+OCT RETINAL IMAGE CATEGORIES
+
+CNV:
+Choroidal Neovascularization refers to abnormal blood vessel
+growth beneath the retina. OCT images may show changes in
+retinal structure and fluid-related abnormalities.
+
+DME:
+Diabetic Macular Edema involves swelling in the macula associated
+with diabetes. OCT images may show retinal thickening and fluid.
+
+DRUSEN:
+Drusen are deposits that can accumulate beneath the retina.
+They may appear as elevations or irregularities in retinal layers.
+
+NORMAL:
+A normal OCT image generally shows an organized retinal
+structure without the characteristic abnormalities represented
+by the other categories.
+
+These descriptions are educational summaries, not diagnostic
+criteria. An OCT image must be interpreted by a qualified
+eye-care professional.

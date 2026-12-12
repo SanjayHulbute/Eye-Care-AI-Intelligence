@@ -1,0 +1,16 @@
+OCT FUNDAMENTALS
+
+Optical Coherence Tomography (OCT) is a non-invasive imaging
+technology used to create cross-sectional images of the retina.
+
+OCT images help visualize retinal layers and identify structural
+changes in the eye.
+
+OCT is commonly used in ophthalmology for examining retinal
+conditions and monitoring changes over time.
+
+The four categories used in this educational project are:
+CNV, DME, DRUSEN, and NORMAL.
+
+This project uses a limited subset of the public OCT2017 dataset
+for educational machine learning experiments.

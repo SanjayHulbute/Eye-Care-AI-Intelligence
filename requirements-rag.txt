@@ -1,0 +1,7 @@
+# Install separately; local LLM runtime (Ollama) is installed separately.
+langchain
+langchain-community
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+pypdf
